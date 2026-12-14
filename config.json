@@ -1,0 +1,107 @@
+{
+  "ntfy_topic": "",
+  "ntfy_server": "https://ntfy.sh",
+  "domain": "www.vinted.fr",
+  "pages_per_search": 1,
+  "min_reference_listings": 8,
+  "max_notifications_per_run": 10,
+  "loop_interval_minutes": 15,
+  "resale_discount": 0.85,
+  "costs": {
+    "buyer_protection_fixed": 0.70,
+    "buyer_protection_percent": 5,
+    "shipping_in": 4.0,
+    "packaging": 0.5
+  },
+  "offer": {
+    "discount_eur": 10,
+    "min_ratio": 0.6,
+    "fallback_ratio": 0.8
+  },
+  "watches": [
+    {
+      "name": "Alo Yoga perso",
+      "mode": "perso",
+      "search": "alo yoga",
+      "brands": ["Alo Yoga", "Alo"],
+      "sizes": ["L", "XL"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette"],
+      "max_ratio_to_median": 1.0,
+      "top": 5
+    },
+    {
+      "name": "On Cloud perso",
+      "mode": "perso",
+      "search": "on cloud",
+      "brands": ["On", "On Running"],
+      "sizes": ["L", "XL"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette"],
+      "max_ratio_to_median": 1.0,
+      "top": 5
+    },
+    {
+      "name": "Carhartt Detroit",
+      "mode": "revente",
+      "search": "carhartt detroit",
+      "brands": ["Carhartt", "Carhartt WIP"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette", "tres_bon_etat"],
+      "price_min": 40, "price_max": 150, "min_profit": 20, "top": 3
+    },
+    {
+      "name": "Ralph Lauren pull",
+      "mode": "revente",
+      "search": "ralph lauren pull",
+      "brands": ["Ralph Lauren", "Polo Ralph Lauren"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette", "tres_bon_etat"],
+      "price_min": 40, "price_max": 150, "min_profit": 20, "top": 3
+    },
+    {
+      "name": "North Face Nuptse",
+      "mode": "revente",
+      "search": "the north face nuptse",
+      "brands": ["The North Face"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette", "tres_bon_etat"],
+      "price_min": 40, "price_max": 150, "min_profit": 20, "top": 3
+    },
+    {
+      "name": "Nike Tech Fleece",
+      "mode": "revente",
+      "search": "nike tech fleece",
+      "brands": ["Nike"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette", "tres_bon_etat"],
+      "price_min": 40, "price_max": 150, "min_profit": 20, "top": 3
+    },
+    {
+      "name": "Arc'teryx",
+      "mode": "revente",
+      "search": "arcteryx veste",
+      "brands": ["Arc'teryx", "Arcteryx"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette", "tres_bon_etat"],
+      "price_min": 40, "price_max": 150, "min_profit": 20, "top": 3
+    },
+    {
+      "name": "Salomon XT-6",
+      "mode": "revente",
+      "search": "salomon xt-6",
+      "brands": ["Salomon"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette", "tres_bon_etat"],
+      "price_min": 40, "price_max": 150, "min_profit": 20, "top": 3
+    },
+    {
+      "name": "Lacoste",
+      "mode": "revente",
+      "search": "lacoste veste",
+      "brands": ["Lacoste"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette", "tres_bon_etat"],
+      "price_min": 40, "price_max": 150, "min_profit": 20, "top": 3
+    },
+    {
+      "name": "Stone Island",
+      "mode": "revente",
+      "search": "stone island",
+      "brands": ["Stone Island"],
+      "conditions": ["neuf_avec_etiquette", "neuf_sans_etiquette", "tres_bon_etat"],
+      "price_min": 40, "price_max": 150, "min_profit": 20, "top": 3
+    }
+  ]
+}
