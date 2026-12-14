@@ -12,7 +12,7 @@ Chaque alerte contient une **offre conseillée** (prix − 10 €, ou 80 % du pr
 ## 1. Installer ntfy sur ton téléphone (2 min)
 
 1. Installe l'appli **ntfy** (App Store ou Google Play).
-2. Appuie sur **+** et abonne-toi à un sujet au nom unique et difficile à deviner, par exemple `vinted-moh-8f3k2q`.
+2. Appuie sur **+** et abonne-toi à un sujet au nom unique et difficile à deviner, par exemple `vinted-tonprenom-<lettres et chiffres au hasard>`.
    ⚠️ Toute personne qui connaît ce nom peut lire tes alertes : ne le partage pas.
 
 ## 2. Faire tourner le bot gratuitement 24 h/24 avec GitHub (10 min)
@@ -21,7 +21,7 @@ Chaque alerte contient une **offre conseillée** (prix − 10 €, ou 80 % du pr
 2. Clique sur **New repository**. Donne-lui un nom, par exemple `bot-vinted`, choisis **Public** (les minutes sont illimitées en public), puis **Create**.
 3. Clique sur **uploading an existing file** et dépose **tout le contenu** du dossier `vinted-bot`, y compris le dossier `.github`. Valide avec **Commit changes**.
    Si le dossier `.github` ne passe pas par glisser-déposer : clique sur **Add file → Create new file**, tape `.github/workflows/vinted-bot.yml` comme nom, puis colle le contenu du fichier.
-4. Va dans **Settings → Secrets and variables → Actions → New repository secret**. Mets `NTFY_TOPIC` comme nom et ton sujet ntfy (ex. `vinted-moh-8f3k2q`) comme valeur.
+4. Va dans **Settings → Secrets and variables → Actions → New repository secret**. Mets `NTFY_TOPIC` comme nom et ton sujet ntfy (ex. `vinted-tonprenom-<lettres et chiffres au hasard>`) comme valeur.
 5. Va dans l'onglet **Actions**, active les workflows si GitHub le demande, puis ouvre **Bot Vinted → Run workflow** pour faire un premier essai.
 
 Ensuite, le bot tourne tout seul toutes les 15 minutes environ.
